@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 571945699, guid: 05af13bf676a9fc47b68e0d55d1edc06, type: 3}
+  m_Name: Core
+  m_EditorClassIdentifier: 
+  _author: 
+  _prefabs: []
+  SpawnGun: {fileID: 0}

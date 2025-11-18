@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BIMOS-MODDING/BIMOS-MODDING.csproj" />
+  <Project Path="Mod/Mod.csproj" Id="9d0b4486-03a3-477d-af13-6b6b5ecda852" />
+</Solution>
