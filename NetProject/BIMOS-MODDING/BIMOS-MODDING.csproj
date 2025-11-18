@@ -21,290 +21,287 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<Reference Include="kadenzombie8.bimos">
-		  <HintPath>..\..\BIMOS-Modding-Project\_build\BIMOS-Modding-Project_Data\Managed\kadenzombie8.bimos.dll</HintPath>
-		</Reference>
 		<Reference Include="Unity.Animation.Rigging">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.Animation.Rigging.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.Animation.Rigging.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.Animation.Rigging.DocCodeExamples">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.Animation.Rigging.DocCodeExamples.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.Animation.Rigging.DocCodeExamples.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.Burst">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.Burst.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.Burst.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.Burst.Unsafe">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.Burst.Unsafe.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.Burst.Unsafe.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.InputSystem">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.InputSystem.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.InputSystem.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.InputSystem.ForUI">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.InputSystem.ForUI.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.InputSystem.ForUI.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.Mathematics">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.Mathematics.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.Mathematics.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.RenderPipeline.Universal.ShaderLibrary">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.RenderPipeline.Universal.ShaderLibrary.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.RenderPipeline.Universal.ShaderLibrary.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.RenderPipelines.Core.Runtime">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.RenderPipelines.Core.ShaderLibrary">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.RenderPipelines.Core.ShaderLibrary.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.RenderPipelines.Core.ShaderLibrary.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.RenderPipelines.Universal.Runtime">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.RenderPipelines.Universal.Shaders">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.RenderPipelines.Universal.Shaders.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.RenderPipelines.Universal.Shaders.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.XR.CoreUtils">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.XR.CoreUtils.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.XR.CoreUtils.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.XR.Management">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.XR.Management.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.XR.Management.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.XR.OpenXR">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.XR.OpenXR.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.XR.OpenXR.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.XR.OpenXR.Features.ConformanceAutomation">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.XR.OpenXR.Features.ConformanceAutomation.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.XR.OpenXR.Features.ConformanceAutomation.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.XR.OpenXR.Features.MetaQuestSupport">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.XR.OpenXR.Features.MetaQuestSupport.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.XR.OpenXR.Features.MetaQuestSupport.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.XR.OpenXR.Features.MockRuntime">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.XR.OpenXR.Features.MockRuntime.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.XR.OpenXR.Features.MockRuntime.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.XR.OpenXR.Features.OculusQuestSupport">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.XR.OpenXR.Features.OculusQuestSupport.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.XR.OpenXR.Features.OculusQuestSupport.dll</HintPath>
 		</Reference>
 		<Reference Include="Unity.XR.OpenXR.Features.RuntimeDebugger">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\Unity.XR.OpenXR.Features.RuntimeDebugger.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\Unity.XR.OpenXR.Features.RuntimeDebugger.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.AccessibilityModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.AccessibilityModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.AccessibilityModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.AIModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.AIModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.AIModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.AndroidJNIModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.AndroidJNIModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.AndroidJNIModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.AnimationModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.AnimationModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.AnimationModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.ARModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.ARModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.ARModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.AssetBundleModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.AssetBundleModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.AssetBundleModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.AudioModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.AudioModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.AudioModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.ClothModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.ClothModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.ClothModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.ClusterInputModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.ClusterInputModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.ClusterInputModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.ClusterRendererModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.ClusterRendererModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.ClusterRendererModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.ContentLoadModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.ContentLoadModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.ContentLoadModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.CoreModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.CoreModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.CrashReportingModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.CrashReportingModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.CrashReportingModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.DirectorModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.DirectorModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.DirectorModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.DSPGraphModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.DSPGraphModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.DSPGraphModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.GameCenterModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.GameCenterModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.GameCenterModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.GIModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.GIModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.GIModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.GridModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.GridModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.GridModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.HotReloadModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.HotReloadModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.HotReloadModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.ImageConversionModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.ImageConversionModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.IMGUIModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.IMGUIModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.InputLegacyModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.InputModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.InputModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.InputModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.JSONSerializeModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.JSONSerializeModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.JSONSerializeModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.LocalizationModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.LocalizationModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.LocalizationModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.NVIDIAModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.NVIDIAModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.NVIDIAModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.ParticleSystemModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.ParticleSystemModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.ParticleSystemModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.PerformanceReportingModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.PerformanceReportingModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.PerformanceReportingModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.Physics2DModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.Physics2DModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.Physics2DModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.PhysicsModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.PhysicsModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.ProfilerModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.ProfilerModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.ProfilerModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.PropertiesModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.PropertiesModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.PropertiesModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.ScreenCaptureModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.ScreenCaptureModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.ScreenCaptureModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.SharedInternalsModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.SharedInternalsModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.SharedInternalsModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.SpatialTracking">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.SpatialTracking.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.SpatialTracking.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.SpriteMaskModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.SpriteMaskModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.SpriteMaskModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.SpriteShapeModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.SpriteShapeModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.SpriteShapeModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.StreamingModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.StreamingModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.StreamingModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.SubstanceModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.SubstanceModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.SubstanceModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.SubsystemsModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.SubsystemsModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.SubsystemsModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.TerrainModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.TerrainModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.TerrainModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.TerrainPhysicsModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.TerrainPhysicsModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.TerrainPhysicsModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.TextCoreFontEngineModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.TextCoreFontEngineModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.TextCoreFontEngineModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.TextCoreTextEngineModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.TextCoreTextEngineModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.TextCoreTextEngineModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.TextRenderingModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.TilemapModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.TilemapModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.TilemapModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.TLSModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.TLSModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.TLSModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UI">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UI.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UI.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UIElementsModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UIElementsModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UIElementsModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UIModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UIModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UmbraModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UmbraModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UmbraModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UnityAnalyticsCommonModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UnityAnalyticsCommonModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UnityAnalyticsCommonModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UnityAnalyticsModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UnityAnalyticsModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UnityAnalyticsModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UnityConnectModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UnityConnectModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UnityConnectModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UnityCurlModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UnityCurlModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UnityCurlModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UnityTestProtocolModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UnityTestProtocolModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UnityTestProtocolModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UnityWebRequestAssetBundleModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UnityWebRequestAudioModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UnityWebRequestModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UnityWebRequestModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UnityWebRequestModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UnityWebRequestTextureModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.UnityWebRequestWWWModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.VehiclesModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.VehiclesModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.VehiclesModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.VFXModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.VFXModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.VFXModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.VideoModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.VideoModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.VideoModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.VirtualTexturingModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.VirtualTexturingModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.VirtualTexturingModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.VRModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.VRModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.VRModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.WindModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.WindModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.WindModule.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.XR.LegacyInputHelpers">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.XR.LegacyInputHelpers.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.XR.LegacyInputHelpers.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.XRModule">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\VTL_Data\Managed\UnityEngine.XRModule.dll</HintPath>
+			<HintPath>$(BIMOSDATA_DIR)\Managed\UnityEngine.XRModule.dll</HintPath>
 		</Reference>
 		<Reference Include="MelonLoader">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\MelonLoader\net35\MelonLoader.dll</HintPath>
+			<HintPath>$(BIMOS_DIR)\MelonLoader\net35\MelonLoader.dll</HintPath>
 		</Reference>
 		<Reference Include="0Harmony">
-			<HintPath>D:\Games\_KK PCVR (Recommended)-20250307T164118Z-001\_KK PCVR (Recommended)\MelonLoader\net35\0Harmony.dll</HintPath>
+			<HintPath>$(BIMOS_DIR)\MelonLoader\net35\0Harmony.dll</HintPath>
 		</Reference>
 
 	</ItemGroup>
