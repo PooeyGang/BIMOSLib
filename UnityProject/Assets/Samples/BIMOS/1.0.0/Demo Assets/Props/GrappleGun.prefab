@@ -248,6 +248,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  OnPhysicsTick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &2871284152584348695
 GameObject:
   m_ObjectHideFlags: 0
@@ -734,7 +737,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4929446416404991574}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c872399793402c14c97544f80be22d90, type: 3}
+  m_Script: {fileID: 1170435355, guid: 05af13bf676a9fc47b68e0d55d1edc06, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   _barrelTransform: {fileID: 8591380288388308111}
@@ -978,6 +981,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  OnPhysicsTick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &8670330048573386435
 GameObject:
   m_ObjectHideFlags: 0

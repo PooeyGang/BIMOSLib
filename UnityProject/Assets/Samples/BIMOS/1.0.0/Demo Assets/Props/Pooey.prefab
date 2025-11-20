@@ -429,6 +429,9 @@ MonoBehaviour:
   OnTick:
     m_PersistentCalls:
       m_Calls: []
+  OnPhysicsTick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &417995102385220490 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7037663788117198325, guid: aef649ce331cdf7418a48b3c6c7c68c5, type: 3}
@@ -599,6 +602,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   OnTick:
+    m_PersistentCalls:
+      m_Calls: []
+  OnPhysicsTick:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &779072134442385751 stripped
@@ -773,6 +779,9 @@ MonoBehaviour:
   OnTick:
     m_PersistentCalls:
       m_Calls: []
+  OnPhysicsTick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &2133136374076287502 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8790364033423574129, guid: aef649ce331cdf7418a48b3c6c7c68c5, type: 3}
@@ -897,6 +906,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   OnTick:
+    m_PersistentCalls:
+      m_Calls: []
+  OnPhysicsTick:
     m_PersistentCalls:
       m_Calls: []
 --- !u!1 &2201296924551735407 stripped
@@ -1071,6 +1083,9 @@ MonoBehaviour:
   OnTick:
     m_PersistentCalls:
       m_Calls: []
+  OnPhysicsTick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &4582802109416850104 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -2594447743314367289, guid: aef649ce331cdf7418a48b3c6c7c68c5, type: 3}
@@ -1243,6 +1258,9 @@ MonoBehaviour:
   OnTick:
     m_PersistentCalls:
       m_Calls: []
+  OnPhysicsTick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &4793992847158208428 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2801351811619736019, guid: aef649ce331cdf7418a48b3c6c7c68c5, type: 3}
@@ -1413,6 +1431,9 @@ MonoBehaviour:
   OnTick:
     m_PersistentCalls:
       m_Calls: []
+  OnPhysicsTick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!82 &5739415358951083759
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1519,7 +1540,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4793992847158208428}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: eb14dedf93abc044ea2d31402b4c9410, type: 3}
+  m_Script: {fileID: 1670843496, guid: 05af13bf676a9fc47b68e0d55d1edc06, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   _audioClips:
@@ -1700,6 +1721,9 @@ MonoBehaviour:
   OnTick:
     m_PersistentCalls:
       m_Calls: []
+  OnPhysicsTick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &6144820167067223438 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3540111724876131313, guid: aef649ce331cdf7418a48b3c6c7c68c5, type: 3}
@@ -1870,6 +1894,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   OnTick:
+    m_PersistentCalls:
+      m_Calls: []
+  OnPhysicsTick:
     m_PersistentCalls:
       m_Calls: []
 --- !u!4 &7200535367934560660 stripped
@@ -2049,6 +2076,9 @@ MonoBehaviour:
   OnTick:
     m_PersistentCalls:
       m_Calls: []
+  OnPhysicsTick:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &8999750305757323816 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1766044927906401367, guid: aef649ce331cdf7418a48b3c6c7c68c5, type: 3}
@@ -2219,5 +2249,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   OnTick:
+    m_PersistentCalls:
+      m_Calls: []
+  OnPhysicsTick:
     m_PersistentCalls:
       m_Calls: []

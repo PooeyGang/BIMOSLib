@@ -66,9 +66,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 2613870063554952515}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 64dcda54a3da6d84ba88d73645501dac, type: 3}
+  m_Script: {fileID: 1710672747, guid: 05af13bf676a9fc47b68e0d55d1edc06, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  DamagedEvent:
+    m_PersistentCalls:
+      m_Calls: []
   _meshRenderer1: {fileID: 494781719989613047}
   _meshRenderer2: {fileID: 3141142659236054610}
   _audioSource: {fileID: 5744736371031330470}
@@ -82,7 +85,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 4951e2d2883918544ac282e915d0f1c7, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 4951e2d2883918544ac282e915d0f1c7, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1

@@ -147,7 +147,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 208645783609807860}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5499d4b8add6ce445ba426369b6aecf4, type: 3}
+  m_Script: {fileID: -119864891, guid: 05af13bf676a9fc47b68e0d55d1edc06, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   MoveSpeed: 6

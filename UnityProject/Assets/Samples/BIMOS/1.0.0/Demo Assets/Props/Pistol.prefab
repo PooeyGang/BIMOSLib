@@ -268,7 +268,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1595842515161726029}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c6d2e9c86fd28bf4d91eb0c00025beb0, type: 3}
+  m_Script: {fileID: -567817478, guid: 05af13bf676a9fc47b68e0d55d1edc06, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   OnActivate:
@@ -305,7 +305,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1595842515161726029}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c6d2e9c86fd28bf4d91eb0c00025beb0, type: 3}
+  m_Script: {fileID: -567817478, guid: 05af13bf676a9fc47b68e0d55d1edc06, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   OnActivate:
@@ -354,7 +354,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1595842515161726029}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c6d2e9c86fd28bf4d91eb0c00025beb0, type: 3}
+  m_Script: {fileID: -567817478, guid: 05af13bf676a9fc47b68e0d55d1edc06, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   OnActivate:
@@ -5226,6 +5226,9 @@ ParticleSystemRenderer:
   m_ReflectionProbeUsage: 0
   m_RayTracingMode: 0
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -5381,6 +5384,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -5983,6 +5987,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -7261,7 +7266,7 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
 --- !u!95 &7449317889608970034
 Animator:
-  serializedVersion: 5
+  serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -7275,6 +7280,7 @@ Animator:
   m_ApplyRootMotion: 0
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
   m_WarningMessage: 
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1

@@ -49,6 +49,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\TutorialInfo\Scripts\Editor\ReadmeEditor.cs" />
+    <Compile Include="Assets\Editor\ScriptReplacer.cs" />
     <Compile Include="Assets\Editor\DebugToolsForModThatIsNotAMod.cs" />
     <Compile Include="Assets\Editor\MissingScriptReplacer.cs" />
   </ItemGroup>
